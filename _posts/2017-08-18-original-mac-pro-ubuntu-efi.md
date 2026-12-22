@@ -50,7 +50,7 @@ The 2006 and 2008 Mac Pro are unusual. They have 64-bit processors and data buse
       linux /efi/boot/linux-xenial64 priority=low vga=normal video=efifb noefi
       initrd /efi/boot/initrd-xenial64.gz
     } {% endhighlight %}
-{:start="9"}
+{:start="8"}
 8. Boot installer USB on Mac, select Xenial from GRUB, and install Linux on your drive. Make sure it creates a UEFI boot partition to store the kernel and GRUB.
 9. **Once installation is complete, your Mac will probably not start Linux.**
 10. Restart your Mac, and select your Linux partition. It should show up as `EFI Boot`.
@@ -76,7 +76,3 @@ The 2006 and 2008 Mac Pro are unusual. They have 64-bit processors and data buse
 
 * [Christopher Smart's post](https://blog.christophersmart.com/2009/12/22/updated-efi-grub2-tarball-including-64bit/), where he figured a lot out and made many files available himself.
 * [Serge M's post](http://blog.sergem.net/how-to-install-ubuntu-14-04-on-macpro-11-efi-boot-mode/) which outlined many of the basic steps. For my own setup I had to make some additional alterations to get a stable computing environment.
-
-##### Who's Varun?
-
-_I most recently was the founder of an HR tech startup, [Disqovery](http://disqovery.com). I have worn many hats, and I like making things. I also like talking business. You can reach me at [me@varunmehta.com](mailto:me@varunmehta.com), [Mastodon](https://fosstodon.org/@smartperson), [Github](https://github.com/smartperson), and [LinkedIn](https://linkedin.com/in/varunkmehta)._

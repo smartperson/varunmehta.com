@@ -179,7 +179,3 @@ Getting my STK500 to flash the bootloader was unpleasant. I'll spare the details
 Code for this project is available as a [GitHub repository](https://github.com/smartperson/Logitech-Z680-LCD-Translator). I created my own version of LiquidCrystal that is designed for the NHD Character OLEDs instead. It's very messy and not ready for primetime. When it is, I'll spin it off into a proper Arduino library with its own github repo.
 
 The next step is figuring out exactly how to cram all of these electronics into the speaker control pod, in a way that works reliably and looks good. Maybe we can also get some bonus functionality. The character OLED datasheet has some neat features.
-
-#### Who's Varun?
-
-_I most recently was the founder of an HR tech startup, [Disqovery](http://disqovery.com). I have worn many hats, and I like making things. I also like talking business. You can reach me at [me@varunmehta.com](mailto:me@varunmehta.com), [Mastodon](https://fosstodon.org/@smartperson), [Github](https://github.com/smartperson), and [LinkedIn](https://linkedin.com/in/varunkmehta)._

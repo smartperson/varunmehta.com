@@ -77,7 +77,3 @@ A few challenges already stand out to me on making any of this possible.
 #### Follow along!
 
 This should be a fun time! I'll add more posts as I work out the rest of the systems. If you want livestreaming updates, you can check out my [YouTube Channel](https://www.youtube.com/channel/UC0V--Ek0C3I9ztkxQN6iQnw/), where I livestream most of my work on this project. Also, I'll be checking in all of my progress on [GitHub](https://github.com/smartperson/spartan-edge-accelerator-graphical-system).
-
-&mdash;&nbsp;Varun
-
-_Who's Varun? I work in Product at [ALICE](https://alice-app.com), and I was previously founder of an HR tech startup [Disqovery](http://disqovery.com). I have worn many hats, and I like making things. I also like talking business. You can reach me at [me@varunmehta.com](mailto:me@varunmehta.com), [Mastodon](https://fosstodon.org/@smartperson), [Github](https://github.com/smartperson), and [LinkedIn](https://linkedin.com/in/varunkmehta)._

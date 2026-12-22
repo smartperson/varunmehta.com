@@ -1,0 +1,4 @@
+&mdash;&nbsp;Varun
+
+
+_Who's Varun? I'm a tech and product guy who's founded and joined a number of startups. Check my [LinkedIn](https://linkedin.com/in/varunkmehta) for that. I have worn many hats, and I like making things. Check [Github](https://github.com/smartperson) for that. I also like talking business, and advising startups and early stage founders. Reach me at [me@varunmehta.com](mailto:me@varunmehta.com) for that. I keep aquarium fish and live food cultures, and I run a NYC-based shop called [Dora's Aquatics](https://dorasaquatics.nyc). Socialize on [Mastodon](https://masto.nyc/@smartperson) and I run the [video.nyc](https://video.nyc) Peertube instance._

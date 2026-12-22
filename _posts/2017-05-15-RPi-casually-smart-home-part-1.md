@@ -125,9 +125,3 @@ You can keep an eye on my code work on [github](https://github.com/smartperson/r
 There's a lot more to talk about what's already done, and then we can get to other fun things: sounds, sensors, lights, cases. Stay tuned!
 
 {% include image.md image_url="/img/2017/05/part1-preview.jpg" %}
-
-*-vkm*
-
-##### Who's Varun?
-
-_I most recently was the founder of an HR tech startup, [Disqovery](http://disqovery.com). I have worn many hats, and I like making things. I also like talking business. You can reach me at [me@varunmehta.com](mailto:me@varunmehta.com), [Mastodon](https://fosstodon.org/@smartperson), [Github](https://github.com/smartperson), and [LinkedIn](https://linkedin.com/in/varunkmehta)._

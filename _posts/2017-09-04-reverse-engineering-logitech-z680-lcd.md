@@ -198,7 +198,3 @@ Code for this project is available as a [GitHub repository](https://github.com/s
 This has been a blast to reverse engineer; we have figured everything out about this LCD system, and we can replace it with whatever we want.
 
 The plan is to get the Arduino working reliably with a parallel character LCD, then somehow fit it all inside the control pod. I'm looking at 2x20 displays to find one that will fit and work well. I think I'll try and find an OLED; I'm tired of backlights, and OLED feels more like the VFDs of old.
-
-#### Who's Varun?
-
-_I most recently was the founder of an HR tech startup, [Disqovery](http://disqovery.com). I have worn many hats, and I like making things. I also like talking business. You can reach me at [me@varunmehta.com](mailto:me@varunmehta.com), [Mastodon](https://fosstodon.org/@smartperson), [Github](https://github.com/smartperson), and [LinkedIn](https://linkedin.com/in/varunkmehta)._

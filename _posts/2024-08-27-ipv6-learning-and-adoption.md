@@ -40,7 +40,3 @@ Once the tunnel was set up, most of the certificate course was easy enough to pr
 **Free t-shirt!** Apparently Hurricane Electric sends a nerdy-looking t-shirt to folks who finish their course to the Sage level. I didn't know this until I finished the certificate program. I look forward to receiving it and showing it off.
 
 **Unexpected IP issues with major servers, to be resolved.** Unfortunately, now that our family home is on IPv6, it's triggering some security protections on websites like Google. While I don't mind much, as I've been minimizing how much I use Google (including Gmail), the rest of the family has noticed and is being irked by the fact they need to solve a Google CAPTCHA a couple of times a day for each device they use. Some HE tunnel users [also noticed this issue](https://forums.he.net/index.php?topic=4253.0), and I have to get caught up on the discussion and figure out if any of these will help us. It might be as simple as just waiting for Google to realize that we're legit, I don't know.
-
-&mdash;&nbsp;Varun
-
-_Who's Varun? I've been in Product at [Noom](https://noom.com), and I was previously founder of an HR tech startup [Disqovery](http://disqovery.com). I have worn many hats, and I like making things. I also like talking business. You can reach me at [me@varunmehta.com](mailto:me@varunmehta.com), [Mastodon](https://fosstodon.org/@smartperson), [Github](https://github.com/smartperson), and [LinkedIn](https://linkedin.com/in/varunkmehta)._

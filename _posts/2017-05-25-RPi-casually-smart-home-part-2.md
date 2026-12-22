@@ -103,9 +103,3 @@ If you're looking for a good logic analyzer with amazing software, you have to g
 #### What's next
 
 As always, you can keep an eye on my code work on [github](https://github.com/smartperson/rpi-location-monitor). I hope to have a post on i2c displays and casual graphics ready soon.
-
-*-vkm*
-
-##### Who's Varun?
-
-_I most recently was the founder of an HR tech startup, [Disqovery](http://disqovery.com). I have worn many hats, and I like making things. I also like talking business. You can reach me at [me@varunmehta.com](mailto:me@varunmehta.com), [Mastodon](https://fosstodon.org/@smartperson), [Github](https://github.com/smartperson), and [LinkedIn](https://linkedin.com/in/varunkmehta)._

@@ -58,7 +58,3 @@ If my math/chemistry calculations hold out, I could see how it's great for addin
 #### Next step: try it and see
 
 I want to get one of these for myself. If I do, I'll run some tests, as methodically as I can, and share my findings here on how well the Sochting Oxydator does (or doesn't!) work. I wouldn't mind removing the air pump from my indoor pond, if I can get away with it.
-
-&mdash;&nbsp;Varun
-
-_Who's Varun? Currently Product at [CLEAR](https://clearme.com). I've been in Product at [Noom](https://noom.com), Hotel Tech with ALICE, now [Actabl](https://actabl.com/), and I was previously founder of an HR tech startup [Disqovery](http://disqovery.com). I have worn many hats, and I like making things. I also like talking business. You can reach me at [me@varunmehta.com](mailto:me@varunmehta.com), [Mastodon](https://fosstodon.org/@smartperson), [Github](https://github.com/smartperson), and [LinkedIn](https://linkedin.com/in/varunkmehta)._

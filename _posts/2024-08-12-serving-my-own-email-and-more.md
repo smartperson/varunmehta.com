@@ -128,7 +128,3 @@ Having been over a week, it's so far so good! Backups are getting generated. Whe
 #### Now What?
 
 Now we get to have some fun! Send me an email if you want to help me test things out. Also, since MiaB is set up to serve static pages, I was able to migrate my Jekyll git repos and hooks over to the server. Which means that even this blog you're reading (right now at varunmehta.com!) is published and hosted on the very same server. I might even cancel my account with [Dreamhost](https://www.dreamhost.com), my discount shared hosting provider!
-
-&mdash;&nbsp;Varun
-
-_Who's Varun? I've been in Product at [Noom](https://noom.com), and I was previously founder of an HR tech startup [Disqovery](http://disqovery.com). I have worn many hats, and I like making things. I also like talking business. You can reach me at [me@varunmehta.com](mailto:me@varunmehta.com), [Mastodon](https://fosstodon.org/@smartperson), [Github](https://github.com/smartperson), and [LinkedIn](https://linkedin.com/in/varunkmehta)._

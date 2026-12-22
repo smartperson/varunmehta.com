@@ -132,9 +132,3 @@ I also don't handle image titles and alt tags yet, so accessibility suffers righ
 #### Acknowledgements
 
 Christian Specht had a great [blog post](https://christianspecht.de/2014/03/08/generating-an-image-gallery-with-jekyll-and-lightbox2/) which inspired me to use YAML to define the gallery details. I took a different approach, though: one better suited to my blogging needs. The [`jekyll-cloudinary`](https://nhoizey.github.io/jekyll-cloudinary/) plugin is essential, of course. [`jekyll-mdl`](https://github.com/gdg-managua/jekyll-mdl) was a starting point for my site's theme, but I found it needed some modifications to be usable.
-
-*-vkm*
-
-##### Who's Varun?
-
-_I most recently was the founder of an HR tech startup, [Disqovery](http://disqovery.com). I have worn many hats, and I like making things. I also like talking business. You can reach me at [me@varunmehta.com](mailto:me@varunmehta.com), [Mastodon](https://fosstodon.org/@smartperson), [Github](https://github.com/smartperson), and [LinkedIn](https://linkedin.com/in/varunkmehta)._

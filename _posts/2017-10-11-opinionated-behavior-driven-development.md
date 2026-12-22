@@ -52,7 +52,3 @@ I incorporated behavioral testing and BDD into a pretty standard PM workflow. Th
 * **Close development feedback loops as tightly as possible. Automate test runs.** I set up our Rails test environment so that every time a developer saved a source file, the relevant tests would automatically run and report their results onscreen. Within seconds, developers would have feedback on whether they fixed and issue, or made it worse. Tighter feedback loops can speed development.
 
 If you've never heard of BDD before, this post may have piqued your interest. If you're considering it, I hope my experience and implementation will prove helpful. Tools like cucumber are so incredibly flexible, that having some opinion on the "right way" to use them is better than none. Completely disagreeing with me is just as valid as completely agreeing.
-
-&mdash;&nbsp;Varun
-
-_Who's Varun? I most recently was the founder of an HR tech startup, [Disqovery](http://disqovery.com). I have worn many hats, and I like making things. I also like talking business. You can reach me at [me@varunmehta.com](mailto:me@varunmehta.com), [Mastodon](https://fosstodon.org/@smartperson), [Github](https://github.com/smartperson), and [LinkedIn](https://linkedin.com/in/varunkmehta)._

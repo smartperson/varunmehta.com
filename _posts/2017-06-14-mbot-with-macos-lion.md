@@ -75,9 +75,3 @@ mBlock.app includes a full copy of Arduino.app, version 1.6.5-r5. You can modify
 I can relax knowing that when I'm back in New York, my nephew and his father can use his fancy new robot reliably and with ease. Now he can focus on making amazing programs, educational failures, and mischief.
 
 I'd like Arduino to make this change in their code. I've submitted a [pull request](https://github.com/arduino/Arduino/pull/6383), but given the previous comments, it won't get approved without enough [support](https://github.com/arduino/Arduino/issues/3693).
-
-*-vkm*
-
-##### Who's Varun?
-
-_I most recently was the founder of an HR tech startup, [Disqovery](http://disqovery.com). I have worn many hats, and I like making things. I also like talking business. You can reach me at [me@varunmehta.com](mailto:me@varunmehta.com), [Mastodon](https://fosstodon.org/@smartperson), [Github](https://github.com/smartperson), and [LinkedIn](https://linkedin.com/in/varunkmehta)._
